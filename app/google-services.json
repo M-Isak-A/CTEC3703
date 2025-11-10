@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "517733659067",
+    "project_id": "ctec3703-cc29d",
+    "storage_bucket": "ctec3703-cc29d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517733659067:android:12e33009bfe2810bb7149e",
+        "android_client_info": {
+          "package_name": "com.example.cafeapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "517733659067-5j40kfta45h92gk567au6et4c33s4vde.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCornCnccXjhUgaODqDtSyKMvVE-3RCWGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "517733659067-5j40kfta45h92gk567au6et4c33s4vde.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
