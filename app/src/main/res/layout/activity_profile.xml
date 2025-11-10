@@ -4,6 +4,7 @@
     android:id="@+id/profileRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:paddingTop="24dp"
     android:background="#E9E9E9">
 
     <LinearLayout
@@ -126,7 +127,7 @@
 
         <LinearLayout
             android:layout_width="397dp"
-            android:layout_height="139dp"
+            android:layout_height="206dp"
             android:layout_marginTop="12dp"
             android:background="@drawable/bg_card"
             android:orientation="vertical"
@@ -223,7 +224,7 @@
 
         <LinearLayout
             android:layout_width="388dp"
-            android:layout_height="162dp"
+            android:layout_height="103dp"
             android:layout_marginTop="12dp"
             android:background="@drawable/bg_card"
             android:orientation="vertical"
@@ -291,6 +292,6 @@
 
         <View
             android:layout_width="match_parent"
-            android:layout_height="24dp" />
+            android:layout_height="wrap_content" />
     </LinearLayout>
 </ScrollView>
