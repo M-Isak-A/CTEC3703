@@ -41,7 +41,6 @@
                 android:gravity="center"
                 android:background="@android:color/transparent"
                 android:visibility="gone">
-
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -116,7 +115,7 @@
                             android:layout_height="32dp"
                             android:text="-"
                             android:textAlignment="center"
-                            android:textColor="#0B0909"
+                            android:textColor="#000000"
                             android:textSize="16sp"
                             android:textStyle="bold"
                             app:backgroundTint="#E5E5E5"
@@ -125,15 +124,15 @@
                         <TextView
                             android:id="@+id/txtQty1"
                             android:layout_width="44dp"
-                            android:layout_height="32dp"
+                            android:layout_height="match_parent"
                             android:layout_marginStart="8dp"
                             android:layout_marginEnd="8dp"
-                            android:text="0"
-                            android:textStyle="bold"
-                            android:textColor="#4B3E49"
-                            android:gravity="center"
                             android:background="#F1EAF6"
-                            android:textSize="14sp" />
+                            android:gravity="center"
+                            android:text="0"
+                            android:textColor="#4B3E49"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
 
                         <com.google.android.material.button.MaterialButton
                             android:id="@+id/btnPlus1"
@@ -141,11 +140,11 @@
                             android:layout_width="32dp"
                             android:layout_height="32dp"
                             android:text="+"
-                            android:textColor="#1E1E1E"
+                            android:textColor="#FF000000"
                             android:textStyle="bold"
-                            android:textSize="16sp"
+                            android:textSize="18sp"
                             app:backgroundTint="#E5E5E5"
-                            app:cornerRadius="16dp" />
+                            app:cornerRadius="1dp" />
                     </LinearLayout>
                 </LinearLayout>
 

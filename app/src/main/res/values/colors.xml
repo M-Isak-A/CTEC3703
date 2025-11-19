@@ -2,4 +2,8 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- Feedback stars -->
+    <color name="star_selected">#F7B500</color>      <!-- gold -->
+    <color name="star_unselected">#C6C6C6</color>    <!-- light grey -->
+
 </resources>
